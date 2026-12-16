@@ -2,6 +2,24 @@
 
 Ứng dụng máy tính viết bằng **Java + XML**. App thực hiện bốn phép tính cộng, trừ, nhân, chia, lưu lịch sử, xem chi tiết, dùng lại, xóa và chia sẻ kết quả.
 
+## Video demo
+
+[Xem video demo trên Google Drive](https://drive.google.com/file/d/1MeDWHH8vSs7Oj_QA0aN3MBx2nfp24Vz_/view?usp=sharing)
+
+## Ảnh chụp màn hình
+
+| Tính toán | Báo lỗi chia cho 0 | Lịch sử |
+|:---:|:---:|:---:|
+| <img src="screenshots/main.png" width="240" alt="Màn hình chính với kết quả và danh sách phép tính"> | <img src="screenshots/error.png" width="240" alt="Thông báo lỗi khi chia cho 0"> | <img src="screenshots/history.png" width="240" alt="Lịch sử phép tính với Custom ListView"> |
+
+| Chi tiết | Chia sẻ | Giới thiệu |
+|:---:|:---:|:---:|
+| <img src="screenshots/detail.png" width="240" alt="Chi tiết một phép tính"> | <img src="screenshots/share.png" width="240" alt="Bảng chọn ứng dụng để chia sẻ kết quả"> | <img src="screenshots/about.png" width="240" alt="Màn hình About với danh sách phép toán"> |
+
+Bố cục riêng khi xoay ngang:
+
+<img src="screenshots/landscape.png" width="720" alt="Màn hình chính khi xoay ngang">
+
 ## Các màn hình
 
 | Activity | Chức năng |
