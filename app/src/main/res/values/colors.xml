@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#2449A8</color>
+    <color name="primary_light">#DDE8FD</color>
+    <color name="header_subtitle">#C9D7F8</color>
+    <color name="screen_background">#F4F7FC</color>
+    <color name="text_primary">#1B2436</color>
+    <color name="text_secondary">#5B6678</color>
+    <color name="input_border">#C5D0E3</color>
+    <color name="divider">#DCE3EF</color>
+    <color name="danger">#C62828</color>
+    <color name="danger_light">#FFE0E0</color>
+    <color name="add">#15803D</color>
+    <color name="add_light">#DCFCE7</color>
+    <color name="subtract">#2563EB</color>
+    <color name="subtract_light">#DBEAFE</color>
+    <color name="multiply">#7C3AED</color>
+    <color name="multiply_light">#EDE4FE</color>
+    <color name="divide">#C2410C</color>
+    <color name="divide_light">#FFEAD5</color>
+</resources>

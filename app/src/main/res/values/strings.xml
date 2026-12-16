@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Smart Calculator</string>
+    <string name="main_subtitle">MainActivity</string>
+    <string name="first_number">First number</string>
+    <string name="second_number">Second number</string>
+    <string name="op_add">+</string>
+    <string name="op_subtract">−</string>
+    <string name="op_multiply">×</string>
+    <string name="op_divide">÷</string>
+    <string name="name_add">Addition</string>
+    <string name="name_subtract">Subtraction</string>
+    <string name="name_multiply">Multiplication</string>
+    <string name="name_divide">Division</string>
+    <string name="calculate">Calculate</string>
+    <string name="result">RESULT</string>
+    <string name="recent_calculations">Recent calculations</string>
+    <string name="reset">Reset</string>
+    <string name="view_history">View History</string>
+    <string name="history_title">Calculation History</string>
+    <string name="history_subtitle">HistoryActivity</string>
+    <string name="custom_listview">Custom ListView</string>
+    <string name="empty_history">No calculations yet</string>
+    <string name="clear_history">Clear History</string>
+    <string name="detail_title">Calculation Details</string>
+    <string name="detail_subtitle">DetailActivity</string>
+    <string name="calculation_result">Calculation result</string>
+    <string name="operation">Operation</string>
+    <string name="time">Time</string>
+    <string name="reuse">Reuse Calculation</string>
+    <string name="share">Share Result</string>
+    <string name="delete_calculation">Delete Calculation</string>
+    <string name="about">About</string>
+    <string name="about_subtitle">AboutActivity</string>
+    <string name="about_text">LAB 3.1 – Android Native. A calculator that performs arithmetic, keeps your calculation history, and lets you view, reuse, delete and share results.</string>
+    <string name="supported_operations">Supported operations</string>
+    <string name="open_reference">Open Reference</string>
+    <string name="reference_url" translatable="false">https://developer.android.com/</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm_delete">Delete this calculation?</string>
+    <string name="confirm_clear">Delete all calculations?</string>
+    <string name="no_app">No compatible app found</string>
+
+    <plurals name="record_count">
+        <item quantity="one">%d record</item>
+        <item quantity="other">%d records</item>
+    </plurals>
+
+    <string-array name="operations">
+        <item>Addition</item>
+        <item>Subtraction</item>
+        <item>Multiplication</item>
+        <item>Division</item>
+    </string-array>
+</resources>
